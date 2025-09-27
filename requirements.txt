@@ -1,0 +1,26 @@
+# Core dependencies for Gemini AI Practical Examples
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+
+# Data processing and analysis
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.10.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Jupyter notebook
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Additional utilities
+requests>=2.31.0
+tqdm>=4.65.0
